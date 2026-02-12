@@ -1,0 +1,437 @@
+[
+  {
+    "cart": [
+      {
+        "name": "Paneer Tikka",
+        "price": 210,
+        "quantity": 1
+      },
+      {
+        "name": "Veg Maharaja Burger",
+        "price": 159,
+        "quantity": 5
+      },
+      {
+        "name": "Dal Makhani",
+        "price": 180,
+        "quantity": 3
+      }
+    ],
+    "ecoMode": true,
+    "coupon": "SAVE50",
+    "deliveryTime": "now"
+  },
+  {
+    "cart": [
+      {
+        "name": "Dal Makhani",
+        "price": 180,
+        "quantity": 1
+      }
+    ],
+    "ecoMode": false,
+    "coupon": "",
+    "deliveryTime": "now"
+  },
+  {
+    "cart": [
+      {
+        "name": "Veg Maharaja Burger",
+        "price": 159,
+        "quantity": 1
+      },
+      {
+        "name": "Dal Makhani",
+        "price": 180,
+        "quantity": 1
+      },
+      {
+        "name": "Paneer Tikka",
+        "price": 210,
+        "quantity": 2
+      },
+      {
+        "name": "Butter Chicken",
+        "price": 320,
+        "quantity": 2
+      }
+    ],
+    "ecoMode": false,
+    "coupon": "",
+    "deliveryTime": "now"
+  },
+  {
+    "user": "sus",
+    "items": [
+      {
+        "name": "Dal Makhani",
+        "price": 180,
+        "quantity": 1
+      }
+    ],
+    "total": 180,
+    "time": "2026-02-12T15:40:20.782Z"
+  },
+  {
+    "user": "sus",
+    "items": [
+      {
+        "name": "Mixed Veg Salad",
+        "price": 120,
+        "quantity": 3
+      },
+      {
+        "name": "Veg Hakka Noodles",
+        "price": 140,
+        "quantity": 2
+      },
+      {
+        "name": "Veg Maharaja Burger",
+        "price": 159,
+        "quantity": 1
+      },
+      {
+        "name": "Egg Fried Rice",
+        "price": 160,
+        "quantity": 1
+      },
+      {
+        "name": "Dal Makhani",
+        "price": 180,
+        "quantity": 1
+      },
+      {
+        "name": "Paneer Tikka",
+        "price": 210,
+        "quantity": 1
+      },
+      {
+        "name": "Chicken Biryani",
+        "price": 249,
+        "quantity": 1
+      },
+      {
+        "name": "Margherita Pizza",
+        "price": 299,
+        "quantity": 1
+      },
+      {
+        "name": "Butter Chicken",
+        "price": 320,
+        "quantity": 2
+      },
+      {
+        "name": "Mutton Seekh Kebab",
+        "price": 350,
+        "quantity": 2
+      },
+      {
+        "name": "vsfvs",
+        "price": 514,
+        "quantity": 1
+      }
+    ],
+    "total": 2995.8,
+    "time": "2026-02-12T15:49:37.872Z"
+  },
+  {
+    "user": null,
+    "items": [
+      {
+        "name": "Mixed Veg Salad",
+        "price": 120,
+        "quantity": 2
+      },
+      {
+        "name": "Veg Hakka Noodles",
+        "price": 140,
+        "quantity": 2
+      },
+      {
+        "name": "Veg Maharaja Burger",
+        "price": 159,
+        "quantity": 1
+      },
+      {
+        "name": "Egg Fried Rice",
+        "price": 160,
+        "quantity": 1
+      },
+      {
+        "name": "Dal Makhani",
+        "price": 180,
+        "quantity": 1
+      },
+      {
+        "name": "Paneer Tikka",
+        "price": 210,
+        "quantity": 1
+      },
+      {
+        "name": "Chicken Biryani",
+        "price": 249,
+        "quantity": 1
+      },
+      {
+        "name": "Margherita Pizza",
+        "price": 299,
+        "quantity": 1
+      },
+      {
+        "name": "Butter Chicken",
+        "price": 320,
+        "quantity": 1
+      },
+      {
+        "name": "Mutton Seekh Kebab",
+        "price": 350,
+        "quantity": 1
+      },
+      {
+        "name": "vsfvs",
+        "price": 514,
+        "quantity": 1
+      }
+    ],
+    "total": 2363.8,
+    "time": "2026-02-12T15:50:26.460Z"
+  },
+  {
+    "user": "sus",
+    "items": [
+      {
+        "name": "Mixed Veg Salad",
+        "price": 120,
+        "quantity": 3
+      },
+      {
+        "name": "hkbhk",
+        "price": 5,
+        "quantity": 8
+      },
+      {
+        "name": "Veg Hakka Noodles",
+        "price": 140,
+        "quantity": 1
+      },
+      {
+        "name": "Veg Maharaja Burger",
+        "price": 159,
+        "quantity": 1
+      },
+      {
+        "name": "Egg Fried Rice",
+        "price": 160,
+        "quantity": 1
+      },
+      {
+        "name": "Dal Makhani",
+        "price": 180,
+        "quantity": 2
+      },
+      {
+        "name": "Paneer Tikka",
+        "price": 210,
+        "quantity": 1
+      },
+      {
+        "name": "Chicken Biryani",
+        "price": 249,
+        "quantity": 1
+      },
+      {
+        "name": "Margherita Pizza",
+        "price": 299,
+        "quantity": 2
+      },
+      {
+        "name": "Butter Chicken",
+        "price": 320,
+        "quantity": 1
+      }
+    ],
+    "total": 2076.8,
+    "time": "2026-02-12T16:01:07.570Z"
+  },
+  {
+    "user": "sus",
+    "items": [
+      {
+        "name": "hkbhk",
+        "price": 5,
+        "quantity": 8
+      },
+      {
+        "name": "Mixed Veg Salad",
+        "price": 120,
+        "quantity": 2
+      },
+      {
+        "name": "Veg Hakka Noodles",
+        "price": 140,
+        "quantity": 1
+      },
+      {
+        "name": "Veg Maharaja Burger",
+        "price": 159,
+        "quantity": 1
+      },
+      {
+        "name": "Egg Fried Rice",
+        "price": 160,
+        "quantity": 1
+      },
+      {
+        "name": "Dal Makhani",
+        "price": 180,
+        "quantity": 1
+      },
+      {
+        "name": "Paneer Tikka",
+        "price": 210,
+        "quantity": 1
+      },
+      {
+        "name": "Chicken Biryani",
+        "price": 249,
+        "quantity": 1
+      },
+      {
+        "name": "Margherita Pizza",
+        "price": 299,
+        "quantity": 1
+      },
+      {
+        "name": "Butter Chicken",
+        "price": 320,
+        "quantity": 1
+      }
+    ],
+    "total": 1597.6,
+    "time": "2026-02-12T16:02:13.562Z"
+  },
+  {
+    "user": "sus",
+    "items": [
+      {
+        "name": "Veg Maharaja Burger",
+        "price": 159,
+        "quantity": 2
+      },
+      {
+        "name": "hkbhk",
+        "price": 5,
+        "quantity": 8
+      },
+      {
+        "name": "Mixed Veg Salad",
+        "price": 120,
+        "quantity": 2
+      },
+      {
+        "name": "Veg Hakka Noodles",
+        "price": 140,
+        "quantity": 1
+      },
+      {
+        "name": "Egg Fried Rice",
+        "price": 160,
+        "quantity": 1
+      },
+      {
+        "name": "Dal Makhani",
+        "price": 180,
+        "quantity": 1
+      },
+      {
+        "name": "Paneer Tikka",
+        "price": 210,
+        "quantity": 1
+      },
+      {
+        "name": "Chicken Biryani",
+        "price": 249,
+        "quantity": 1
+      },
+      {
+        "name": "Margherita Pizza",
+        "price": 299,
+        "quantity": 1
+      },
+      {
+        "name": "Butter Chicken",
+        "price": 320,
+        "quantity": 1
+      }
+    ],
+    "total": 1724.8,
+    "time": "2026-02-12T16:09:09.628Z"
+  },
+  {
+    "user": "sus",
+    "items": [
+      {
+        "name": "hkbhk",
+        "price": 5,
+        "quantity": 24
+      },
+      {
+        "name": "Mixed Veg Salad",
+        "price": 120,
+        "quantity": 8
+      },
+      {
+        "name": "Veg Hakka Noodles",
+        "price": 140,
+        "quantity": 8
+      },
+      {
+        "name": "Veg Maharaja Burger",
+        "price": 159,
+        "quantity": 8
+      },
+      {
+        "name": "Egg Fried Rice",
+        "price": 160,
+        "quantity": 8
+      },
+      {
+        "name": "Dal Makhani",
+        "price": 180,
+        "quantity": 8
+      },
+      {
+        "name": "Paneer Tikka",
+        "price": 210,
+        "quantity": 8
+      },
+      {
+        "name": "Chicken Biryani",
+        "price": 249,
+        "quantity": 7
+      },
+      {
+        "name": "Margherita Pizza",
+        "price": 299,
+        "quantity": 7
+      },
+      {
+        "name": "Butter Chicken",
+        "price": 320,
+        "quantity": 7
+      },
+      {
+        "name": "Mutton Seekh Kebab",
+        "price": 350,
+        "quantity": 7
+      },
+      {
+        "name": "vsfvs",
+        "price": 514,
+        "quantity": 7
+      }
+    ],
+    "total": 15996.8,
+    "time": "2026-02-12T16:19:16.031Z"
+  }
+]

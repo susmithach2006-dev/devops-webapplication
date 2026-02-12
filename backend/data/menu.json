@@ -1,0 +1,76 @@
+[
+  {
+    "name": "Paneer Tikka",
+    "price": 210,
+    "type": "veg",
+    "serves": 2
+  },
+  {
+    "name": "Veg Maharaja Burger",
+    "price": 159,
+    "type": "veg",
+    "serves": 1
+  },
+  {
+    "name": "Dal Makhani",
+    "price": 180,
+    "type": "veg",
+    "serves": 3
+  },
+  {
+    "name": "Margherita Pizza",
+    "price": 299,
+    "type": "veg",
+    "serves": 2
+  },
+  {
+    "name": "Veg Hakka Noodles",
+    "price": 140,
+    "type": "veg",
+    "serves": 2
+  },
+  {
+    "name": "Mixed Veg Salad",
+    "price": 120,
+    "type": "veg",
+    "serves": 2
+  },
+  {
+    "name": "Chicken Biryani",
+    "price": 249,
+    "type": "non-veg",
+    "serves": 2
+  },
+  {
+    "name": "Butter Chicken",
+    "price": 320,
+    "type": "non-veg",
+    "serves": 3
+  },
+  {
+    "name": "Mutton Seekh Kebab",
+    "price": 350,
+    "type": "non-veg",
+    "serves": 2
+  },
+  {
+    "name": "Egg Fried Rice",
+    "price": 160,
+    "type": "non-veg",
+    "serves": 2
+  },
+  {
+    "name": "vsfvs",
+    "restaurant": "svsvs",
+    "price": 514,
+    "serves": 4,
+    "type": "veg"
+  },
+  {
+    "name": "hkbhk",
+    "restaurant": "nbv",
+    "price": 5,
+    "serves": 5,
+    "type": "veg"
+  }
+]
